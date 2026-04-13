@@ -1,0 +1,4 @@
+rich
+pillow
+pillow-heif
+openai
